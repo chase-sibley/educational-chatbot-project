@@ -10,3 +10,16 @@
 - Created logbook
 - Created a page for deadlines
 - Created the template for the final report and edited it for my project
+
+## 06/12/2026
+
+- Created a prompt for all models in src/prompts/system.ts.
+- Goes through how to structure respones and how it should behave. according to research.
+- So far, provides one example of how a simple conversation should go.
+
+## 11/12/2026
+
+- Added a password requirement for accessing the webpage.
+- Unauthorised users will be redirected to a login webpage where they must enter a website password.
+- Password will be handed to the participants during deployment
+- Introduced to prevent unauthorised users using API tokens.
