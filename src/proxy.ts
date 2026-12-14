@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { COOKIE_NAME, verifyToken } from "@/lib/auth";
 
 
-export async function middleware(request: NextRequest) {
+export async function proxy(request: NextRequest) {
 
     const {pathname } = request.nextUrl;
 

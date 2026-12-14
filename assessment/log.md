@@ -23,3 +23,8 @@
 - Unauthorised users will be redirected to a login webpage where they must enter a website password.
 - Password will be handed to the participants during deployment
 - Introduced to prevent unauthorised users using API tokens.
+
+## 14/12/2026
+
+- Created an evaluation plan for the survey and what to assess the chatbot on.
+- Tried to change the styling but running into errors so will try another time.
