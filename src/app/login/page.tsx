@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import "./login.css";
 
 export default function LoginPage() {
 
@@ -40,11 +41,11 @@ export default function LoginPage() {
 
     return (
 
-        <main className="flex min-h-screen items-center justify-center">
+        <main className="login-main">
 
-            <form onSubmit={handleSubmit} className="flex w-80 flex-col gap-3">
+            <form onSubmit={handleSubmit} className="login-form">
 
-                <h1 className="text-x1 font-semibold">Enter password</h1>
+                <h1 className="login-h1">Enter password</h1>
 
                 <input
 
@@ -54,7 +55,7 @@ export default function LoginPage() {
 
                     onChange={(e) => setPassword(e.target.value)}
 
-                    className="rounded border px-3 py-2"
+                    className="login-input"
 
                     placeholder="Password"
 
@@ -62,9 +63,9 @@ export default function LoginPage() {
 
                 />
 
-                <button type="submit" className="rounded bg-blue-600 px-4 py-2 text-white">Enter</button>
+                <button type="submit" className="login-button">Enter</button>
 
-                {error && <p className="text-sm text-red-600">{error}</p>}
+                {error && <p className="login-error">{error}</p>}
 
             </form>
 

@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+.login-main {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 320px;
+}
+
+.login-h1 {
+    font-weight: bold;
+}
+
+.login-input {
+    padding: 8px 12px;
+    border: 1px solid, gray;
+    border-radius: 6px;
+}
+
+.login-button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background: gray;
+    color: white;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    opacity: 0.8;
+}
+
+.login-error {
+    color: red;
+    font-size: 0.875rem;
+}

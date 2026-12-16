@@ -28,3 +28,8 @@
 
 - Created an evaluation plan for the survey and what to assess the chatbot on.
 - Tried to change the styling but running into errors so will try another time.
+
+## 16/12/2026
+
+- Added a stylesheet to the login page to make it more personalised.
+- Created a landing page that will greet the users.
