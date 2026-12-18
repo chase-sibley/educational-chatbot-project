@@ -78,15 +78,3 @@
     font-size: 0.875rem;
     opacity: 0.75;
 }
-
-.home-footer {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-    font-size: 0.875rem;
-    opacity: 0.7;
-}
-
-.home-footer a {
-    text-decoration: underline;
-}

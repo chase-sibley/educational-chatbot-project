@@ -90,7 +90,7 @@ export default function HomePage() {
 
             </section>
 
-            <footer className="home-footer">
+            <footer className="flex flex-wrap gap-6 text-base underline opacity-90">
 
                 <Link href="/about">About this study</Link>
 

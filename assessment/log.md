@@ -3,7 +3,6 @@
 ## 25/11/2026
 
 - Created repository and initialised the template for the project using [Node.js](https://nodejs.org/en).
-- AI use: [Claude](https://claude.ai/chat/0be3b239-c622-413c-96fb-f14a379673a0)
 
 ## 27/11/2026
 
@@ -33,3 +32,8 @@
 
 - Added a stylesheet to the login page to make it more personalised.
 - Created a landing page that will greet the users.
+
+## 18/12/22026
+
+- Fixed landing page bug.
+- Added an about page and header to all pages.
