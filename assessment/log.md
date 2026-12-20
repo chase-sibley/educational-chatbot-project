@@ -37,3 +37,8 @@
 
 - Fixed landing page bug.
 - Added an about page and header to all pages.
+
+## 20/12/2026
+
+- Added a chat page layout
+- Wait for API keys, then edit to take a response
